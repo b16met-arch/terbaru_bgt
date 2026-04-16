@@ -1,0 +1,24 @@
+Project :  Website PT. Smart Bridge Academy
+
+fitur : 
+- Responsive Design
+- Validasi Form JavaScript
+- Database MySQL
+- Struktur rapih
+
+Poyek : Website Lembaga Pelatihan PT. Smart Bridge Academy
+Nama Asesi : Aditya Zaki Riyanto
+
+Fitur Tambahan Yang Diimplementasikan :
+- Animasi CSS (Hover & Click Effect)
+- Validasi Realtime dan Pesan Sukses
+
+INSTRUKSI INSTALASI:
+1. Ekstrak file .zip ini ke folder htdocs (XAMPP).
+2. Import file jwd_anda.sql melalui PhpMyAdmin.
+3. Akses melalui browser: localhost/JWD_Nama/index.html
+
+Cara Jalankan:
+1.Jalankan XAMPP
+2. Simpan di htdocs
+3. Akses via localhost

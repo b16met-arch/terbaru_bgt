@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pendaftaran - PT. Smart Bridge Academy</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="stylesheet" href="asset/css/style.css" />
+  </head>
+
+  <body>
+    <nav class="navbar">
+      <a href="index.html" class="navbar-logo">PT. Smart Bridge Academy</a>
+
+      <div class="navbar-nav">
+        <a href="index.html">Beranda</a>
+        <a href="about.html">Tentang Kami</a>
+        <a href="layanan.html">Layanan Kami</a>
+        <a href="pendaftaran.html" class="active">Form Pendaftaran</a>
+        <a href="kontak.html">Kontak</a>
+      </div>
+
+      <div class="navbar-extra">
+        <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
+      </div>
+    </nav>
+
+    <section class="daftar-section">
+      <div class="daftar-container">
+        <h2>Form Pendaftaran Online</h2>
+
+        <form action="backend/proses_daftar.php" method="POST" id="formDaftar">
+          <div class="input-group">
+            <label for="nama">Nama Lengkap</label>
+            <input
+              type="text"
+              id="nama"
+              name="nama"
+              placeholder="Contoh: adit"
+            />
+            <div class="error-msg" id="err-nama">Nama tidak boleh kosong.</div>
+          </div>
+
+          <div class="input-group">
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="email@anda.com"
+            />
+            <div class="error-msg" id="err-email">
+              Format email tidak valid.
+            </div>
+          </div>
+
+          <div class="input-group">
+            <label for="hp">Nomor HP</label>
+            <input
+              type="text"
+              id="hp"
+              name="no_hp"
+              placeholder="Contoh: 081234567890"
+            />
+            <div class="error-msg" id="err-hp">
+              No HP harus berupa angka (10-13 digit).
+            </div>
+          </div>
+
+          <div class="input-group">
+            <label for="alamat">Alamat Lengkap</label>
+            <textarea
+              id="alamat"
+              name="alamat"
+              rows="3"
+              placeholder="Masukkan alamat lengkap Anda"
+            ></textarea>
+            <div class="error-msg" id="err-alamat">
+              Alamat minimal 10 karakter.
+            </div>
+          </div>
+
+          <div class="input-group">
+            <label for="program">Program Pelatihan</label>
+            <select id="program" name="program">
+              <option value="">-- Pilih Program Pelatihan --</option>
+              <option value="Pemrograman Web Dasar">
+                1. Pemrograman Web Dasar
+              </option>
+              <option value="Pemrograman Berbasis Objek (OOP)">
+                2. Pemrograman Berbasis Objek (OOP)
+              </option>
+              <option value="Pengembangan Aplikasi Mobile">
+                3. Pengembangan Aplikasi Mobile
+              </option>
+              <option value="Basis Data (Database)">
+                4. Basis Data (Database)
+              </option>
+              <option value="UI/UX Design">5. UI/UX Design</option>
+              <option value="Backend Development">
+                6. Backend Development
+              </option>
+            </select>
+            <div class="error-msg" id="err-program">
+              Silakan pilih salah satu program.
+            </div>
+          </div>
+
+          <button type="submit" class="btn-submit" style="margin-top: 1.5rem">
+            Kirim Pendaftaran
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer Start -->
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- Kiri -->
+        <div class="footer-left">
+          <h3 class="footer-logo">PT. Smart Bridge Academy</h3>
+
+          <p class="footer-info">
+            <i data-feather="map-pin"></i>
+            Jl. Prof. Joko Sutono SH No.1 2A, Jakarta
+          </p>
+
+          <p class="footer-info">
+            <i data-feather="mail"></i>
+            hello@smartbridgeacademy.com
+          </p>
+
+          <p class="footer-info">
+            <i data-feather="phone"></i>
+            +62 856-5670-5788
+          </p>
+
+          <div class="footer-social">
+            <a href="#"><i data-feather="instagram"></i></a>
+            <a href="#"><i data-feather="facebook"></i></a>
+            <a href="#"><i data-feather="twitter"></i></a>
+            <a href="#"><i data-feather="youtube"></i></a>
+          </div>
+        </div>
+
+        <!-- Tengah -->
+        <div class="footer-nav">
+          <h3>Navigasi</h3>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="about.html">Tentang Kami</a></li>
+            <li><a href="layanan.html">Layanan Kami</a></li>
+            <li><a href="pendaftaran.html">Pendaftaran</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+          </ul>
+        </div>
+
+        <!-- Kanan -->
+      </div>
+
+      <div class="footer-bottom">
+        &copy; 2026 PT. Smart Bridge Academy. All Rights Reserved.
+      </div>
+    </footer>
+    <!-- Footer End -->
+
+    <script>
+      feather.replace();
+    </script>
+    <script src="asset/js/script.js"></script>
+  </body>
+</html>
